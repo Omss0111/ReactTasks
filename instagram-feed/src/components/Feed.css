@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+.feed-container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 15px;
+  gap: 35px;
+}
+
+.post-card {
+  width: 100%;
+  max-width: 380px;
+  background: white;
+  padding: 15px;
+  border-radius: 4px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.18);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.2);
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  font-size: 14px;
+  color: #333;
+}
+
+.follow-btn {
+  background: white;
+  border: 1px solid #91c5c0;
+  color: #72aaa4;
+  padding: 5px 13px;
+  border-radius: 4px;
+  text-transform: uppercase;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.follow-btn:hover {
+  background: #72aaa4;
+  color: white;
+}
+
+.post-image {
+  width: 100%;
+  height: 255px;
+  overflow: hidden;
+}
+
+.post-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.post-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 5px 8px;
+}
+
+.left-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.post-actions svg {
+  cursor: pointer;
+  stroke-width: 1.8;
+  transition: transform 0.2s ease;
+}
+
+.post-actions svg:hover {
+  transform: scale(1.15);
+}
+
+.post-actions .liked {
+  color: red;
+  stroke: red;
+}
+
+.likes {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: #333;
+  margin: 2px 5px 8px;
+}
+
+.post-caption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  font-size: 11px;
+  color: #555;
+  padding: 0 5px 10px;
+}
+
+.post-caption span {
+  font-weight: bold;
+  color: #222;
+}
+
+.post-caption p {
+  margin: 0;
+}
+
+.post-caption a {
+  color: #72aaa4;
+  text-decoration: none;
+}
+
+@media (max-width: 480px) {
+  .feed-container {
+    padding: 20px 10px;
+    gap: 25px;
+  }
+
+  .post-card {
+    max-width: 100%;
+  }
+
+  .post-image {
+    height: 260px;
+  }
+}
